@@ -1,3 +1,4 @@
+```
 CREATE TABLE tb_article (
   `id` int(11) NOT NULL COMMENT 'ID' AUTO_INCREMENT,
   `title` varchar(256) NOT NULL COMMENT '제목',
@@ -7,3 +8,4 @@ CREATE TABLE tb_article (
   `tags` varchar(512) comment '태그'
   PRIMARY KEY(id)
 ) COMMENT='블로그 글';
+```
